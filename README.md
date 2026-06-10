@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm David Santiago Mancera 👋</h1>
-
+<p align="center">
+  <img src="fourier_transparente_perfecto.gif" alt="Animación de Fourier - Santiago" width="650"/>
+</p>
 <h2 align="center" style="color:#6e5494;font-family:monospace;">[ general-purpose backend & systems optimization ]</h2>
 <br>
 
